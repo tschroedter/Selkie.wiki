@@ -25,7 +25,7 @@ The image below shows the result for a set of lines which are 60 points apart on
 
 ![Finished Both 60](https://github.com/tschroedter/Selkie/blob/master/Images/WPF%20-%20Prototype/45%20Degree%20Lines/WPF%20-%20Finished%20-%20Turnradius%2060%20Allowed%20Turns%20Both.png?raw=true)
 
- The history table shows Iteration, length, delta, delta %, type, trail:
+ The history table shows Iteration, length, delta, delta %, type and trail:
 * Iteration is the number of iterations used to find the track.
 * Length is the calculated length of the track from start to end including racetracks.
 * Delta relative to the first found track.
