@@ -52,3 +52,9 @@ The image below shows the result for the same turn radius but with only starport
 The image below shows the result for a turn radius of 120 (double than before) and both turns allowed.
 
 ![Turn Radius 120 Both](https://github.com/tschroedter/Selkie/blob/master/Images/WPF%20-%20Prototype/45%20Degree%20Lines/WPF%20-%20Finished%20-%20Turnradius%20120%20Allowed%20Turns%20Both.png?raw=true)
+
+### Using a grid of lines
+
+The image below shows the result for a grid of lines with the default values.
+
+![Cross Parallel Lines](https://github.com/tschroedter/Selkie/blob/master/Images/WPF%20-%20Prototype/Cross%20Parallel%20Lines/Grid%20With%2010%20Lines.png?raw=true)
