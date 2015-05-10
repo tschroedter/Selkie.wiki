@@ -58,3 +58,24 @@ The image below shows the result for a turn radius of 120 (double than before) a
 The image below shows the result for a grid of lines with the default values.
 
 ![Cross Parallel Lines](https://github.com/tschroedter/Selkie/blob/master/Images/WPF%20-%20Prototype/Cross%20Parallel%20Lines/Grid%20With%2010%20Lines.png?raw=true)
+
+***
+
+# Selkie projects:
+
+* [Selkie](https://github.com/tschroedter/Selkie)
+* Selkie ACO
+* [Selkie Common](https://github.com/tschroedter/Selkie.Common)
+* [Selkie EasyNetQ](https://github.com/tschroedter/Selkie.EasyNetQ)
+* [Selkie Geometry] (https://github.com/tschroedter/Selkie.Geometry)
+* [Selkie NUnit Extensions](https://github.com/tschroedter/Selkie.NUnit.Extensions)
+* Selkie Racetrack
+* Selkie Services ACO
+* Selkie Services Common
+* Selkie Services Lines
+* Selkie Services Monitor
+* Selkie Services Racetracks
+* Selkie Web
+* [Selkie Windsor](https://github.com/tschroedter/Selkie.Windsor)
+* Selkie WPF
+* [Selkie XUnit Extensions](https://github.com/tschroedter/Selkie.XUnit.Extensions)
