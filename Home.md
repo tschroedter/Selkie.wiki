@@ -19,6 +19,8 @@ I used the WPF prototype to confirm the result of the Ant Colonization Algorithm
 
 ![NotStarted](https://github.com/tschroedter/Selkie/blob/master/Images/WPF%20-%20Prototype/45%20Degree%20Lines/WPF%20-%20Not%20Started.png?raw=true)
 
+### Both turns allowed
+
 The image below shows the result for a set of lines which are 60 points apart on a 45 degree angle using the default setting (turn radius 60 points and both turns allowed). 
 * The green highlighted node indicates the start point of the track. 
 * The red highlighted node indicates the end point of the track. 
@@ -33,3 +35,20 @@ The image below shows the result for a set of lines which are 60 points apart on
 * Type is the ant type which found the track.
 * Trail is a list of nodes defining the order in which the survey lines should be traveled.
 
+### Only port turns allowed
+
+The image below shows the result for the same turn radius but with only port turns allowed.
+
+![Only Port]( https://github.com/tschroedter/Selkie/blob/master/Images/WPF%20-%20Prototype/45%20Degree%20Lines/WPF%20-%20Finished%20-%20Turnradius%2060%20Allowed%20Turns%20Port.png?raw=true)
+
+### Only starboard turns allowed
+
+The image below shows the result for the same turn radius but with only starport turns allowed.
+
+![Only Starboard](https://github.com/tschroedter/Selkie/blob/master/Images/WPF%20-%20Prototype/45%20Degree%20Lines/WPF%20-%20Finished%20-%20Turnradius%2060%20Allowed%20Turns%20StarPort.png?raw=true)
+
+### Changing the turn radius
+
+The image below shows the result for a turn radius of 120 (double than before) and both turns allowed.
+
+![Turn Radius 120 Both](https://github.com/tschroedter/Selkie/blob/master/Images/WPF%20-%20Prototype/45%20Degree%20Lines/WPF%20-%20Finished%20-%20Turnradius%20120%20Allowed%20Turns%20Both.png?raw=true)
