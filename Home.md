@@ -61,7 +61,7 @@ The image below shows the result for a grid of lines with the default values.
 
 ***
 
-# Selkie projects:
+### Selkie Projects
 
 * [Selkie](https://github.com/tschroedter/Selkie)
 * Selkie ACO
@@ -71,7 +71,7 @@ The image below shows the result for a grid of lines with the default values.
 * [Selkie NUnit Extensions](https://github.com/tschroedter/Selkie.NUnit.Extensions)
 * Selkie Racetrack
 * Selkie Services ACO
-* Selkie Services Common
+* [Selkie Services Common](https://github.com/tschroedter/Selkie.Services.Common)
 * Selkie Services Lines
 * Selkie Services Monitor
 * Selkie Services Racetracks
