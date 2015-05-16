@@ -4,6 +4,8 @@
 ### To-do explain project structure
 ### To-do explain Bamboo build server
 
+###[Architecture](https://github.com/tschroedter/Selkie/wiki/Architecture)
+
 ## The WPF Prototype
 
 I used the WPF prototype to confirm the result of the Ant Colonization Algorithm (ACO). There is no fancy UI, just the bare minimum to setup ACO and show the results. The main window is split up into two sections: the left hand side allows configuring the system and the right hand side shows the survey lines.
