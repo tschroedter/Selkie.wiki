@@ -22,6 +22,6 @@ Currently Selkie implements the following services:
 ##Each Service is built on top of:
 * EasyNetQ/RabbitMQ 
 * Castle Windsor
-* Messages/Events the services publishes (Common)
+* Service Common (Messages/Events)
 
 ![Service](https://github.com/tschroedter/Selkie/blob/master/Images/Architecture/Service.png?raw=true)
