@@ -1,4 +1,4 @@
-#The architecture
+#The Architecture
 
 The architecture is quite simple, a few services communicating to each other using RabbitMQ and messages/events. Adding new services become quite easy, just connect the new service to the bus.
 
