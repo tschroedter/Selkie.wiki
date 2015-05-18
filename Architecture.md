@@ -13,6 +13,8 @@ Currently Selkie implements the following services:
 * Monitor Services
 
 ##Future services and UIs
+* Import Lines 
+* Export Lines
 * UI WPF
 * UI Web
 * UI Web Api
