@@ -21,9 +21,20 @@ Currently Selkie implements the following services:
 
 ![Selkie Services](https://github.com/tschroedter/Selkie/blob/master/Images/Architecture/Selkie%20Services%20and%20UI.png?raw=true)
 
-##Each Service is built on top of:
+***
+
+##Each Service is built using the following modules:
+* Service Implementation
+* Messages/events the services publishes (Common)
+* Services Common
+
+**Services Common**
 * EasyNetQ/RabbitMQ 
 * Castle Windsor
-* Service Common (Messages/Events)
+* Selkie Service Classes
 
 ![Service](https://github.com/tschroedter/Selkie/blob/master/Images/Architecture/Service.png?raw=true)
+
+###Service on top of Services Common
+
+![Service Details](https://github.com/tschroedter/Selkie/blob/master/Images/Architecture/Service Details.png?raw=true)
