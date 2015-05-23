@@ -8,4 +8,4 @@ Bamboo is used as a build server with custom scripts:
 * to push NuGet packages to ProGet
 
 ## ProGet
-- ProGet as a NuGet repository
+- ProGet is used as a NuGet repository
