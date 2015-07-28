@@ -52,3 +52,31 @@ The image below shows the result for a turn radius of 120 (double than before) a
 The image below shows the result for a grid of lines with the default values.
 
 ![Cross Parallel Lines](https://github.com/tschroedter/Selkie/blob/master/Images/WPF%20-%20Prototype/Cross%20Parallel%20Lines/Grid%20With%2010%20Lines.png?raw=true)
+
+The image below shows the result for a grid of lines with:
+* the a turn radius of 60 points
+* the lines are 30 points apart
+* both turns allowed
+
+![Parallel Lines - Both Turns Enabled](https://github.com/tschroedter/Selkie/blob/master/Images/WPF%20-%20Prototype/Cross%20Parallel%20Lines/Lines%20-%20Parallel%20-%2060%20Turnradius%20-%20Both.png)
+
+The image below shows the result for a grid of lines with:
+* the a turn radius of 60 points
+* the lines are 30 points apart
+* only port turn allowed
+
+![Parallel Lines - Only port turn allowed](https://github.com/tschroedter/Selkie/blob/master/Images/WPF%20-%20Prototype/Cross%20Parallel%20Lines/Lines%20-%20Parallel%20-%2060%20Turnradius%20-%20Port.png)
+
+The image below shows the result for a grid of lines with:
+* the a turn radius of 60 points
+* the lines are 30 points apart
+* only starboard turn allowed
+
+![Parallel Lines - Only starboard turn allowed](https://github.com/tschroedter/Selkie/blob/master/Images/WPF%20-%20Prototype/Cross%20Parallel%20Lines/Lines%20-%20Parallel%20-%2060%20Turnradius%20-%20Starboard.png)
+
+The image below shows the result for a grid of lines with:
+* the a turn radius of 90 points
+* the lines are 30 points apart
+* both turns allowed
+
+![Parallel Lines - Both Turns Enabled](https://github.com/tschroedter/Selkie/blob/master/Images/WPF%20-%20Prototype/Cross%20Parallel%20Lines/Lines%20-%20Parallel%20-%2090%20Turnradius%20-%20Both.png)
