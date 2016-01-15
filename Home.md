@@ -1,5 +1,7 @@
 # Welcome to the Selkie wiki!
 
+There is a short [video](https://youtu.be/dLSQiy0LisU) available about the project.
+
 ###[The WPF Prototype](https://github.com/tschroedter/Selkie/wiki/The-WPF-Prototype)
 ###[The Architecture](https://github.com/tschroedter/Selkie/wiki/Architecture)
 ###[How to build the Selkie project?](https://github.com/tschroedter/Selkie/wiki/How-to-build-the-Selkie-project%3F)
